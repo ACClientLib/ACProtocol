@@ -1143,7 +1143,6 @@
 		</enum>
 		<enum name="EmoteType" parent="uint" text="The EmoteType identifies the type of emote action">
 			<value value="0x00" name="Invalid_EmoteType" />
-			<value value="0x00" name="Invalid_VendorEmoteType" />
 			<value value="0x01" name="Act_EmoteType" />
 			<value value="0x02" name="AwardXP_EmoteType" />
 			<value value="0x03" name="Give_EmoteType" />
