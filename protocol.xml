@@ -6190,7 +6190,7 @@
 					<field type="RestrictionDB" name="Restrictions" text="the access control list for this dwelling object" />
 				</mask>
 				<mask value="0x20000000">
-					<field type="HookType" name="HookItemTypes" text="what type of dwelling hook is this" />
+					<field type="ItemType" name="HookItemTypes" text="the types of items this dwelling hook can hold" />
 				</mask>
 				<mask value="0x00000040">
 					<field type="ObjectId" name="MonarchId" text="this player's monarch" />
@@ -6324,7 +6324,7 @@
 					<field type="HookType" name="HookType" text="the types of hooks this object may be placed on (-1 for hooks)" />
 				</mask>
 				<mask value="0x20000000">
-					<field type="HookType" name="HookItemTypes" text="what type of dwelling hook is this" />
+					<field type="ItemType" name="HookItemTypes" text="the types of items this dwelling hook can hold" />
 				</mask>
 				<mask value="0x00000040">
 					<field type="ObjectId" name="MonarchId" text="this player's monarch" />
