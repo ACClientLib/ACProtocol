@@ -5633,8 +5633,8 @@
 		</type>
 		<type name="Enchantment" text="The Enchantment structure describes an active enchantment.">
 			<field type="LayeredSpellId" name="Id" text="the spell Id of the enchantment" />
-			<field type="ushort" name="HasEquipmentSet" text="Value greater or equal to 1 means we read EquipmentSet" />
 			<field type="SpellCategory" name="SpellCategory" text="the family of related spells this enchantment belongs to" />
+			<field type="ushort" name="HasEquipmentSet" text="Value greater or equal to 1 means we read EquipmentSet" />
 			<field type="uint" name="PowerLevel" text="the difficulty of the spell" />
 			<field type="double" name="StartTime" text="the amount of time this enchantment has been active" />
 			<field type="double" name="Duration" text="the duration of the spell" />
