@@ -8304,7 +8304,7 @@
 				<field type="uint" name="BannedUntil" text="Timestamp when ban expires, or 0 for permaban" />
 				<field type="string" name="Text" text="I believe this will be empty (len=1) in current version" />
 			</type>
-			<type name="Admin_UnknownF7C2" queue="Control" text="Purpose unknown. In captures, always the first message from a new server" type="0xF7C2" lastUpdater="amoeba" lastUpdate="20261222">
+			<type name="Admin_UnknownF7C2" queue="Control" text="Purpose unknown, so the name is made up. In captures, always the first message from a new server, and only around weekly maintenance" type="0xF7C2" lastUpdater="amoeba" lastUpdate="20261222">
 				<field type="uint" name="Unknown" text="Always 1 in captures" />
 			</type>
 			<type name="Admin_ReceiveAccountData" queue="UIQueue" text="Admin Receive Account Data" type="0xF7CA" lastUpdater="zegeger" lastUpdate="20170913">
