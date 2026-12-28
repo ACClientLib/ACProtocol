@@ -58,7 +58,7 @@
 			<value value="0x0008" name="SecureLogin" />
 			<value value="0x0009" name="UIQueue" text="S2C, game events (ordered) and other character related messages" />
 			<value value="0x000A" name="SmartBox" text="S2C, messages mostly related to object creation/deletion and their motion, effects" />
-			<value value="0x0008" name="Observer" />
+			<value value="0x000B" name="Observer" />
 		</enum>
 		<enum name="C2SMessage" text="Client to Server message opcodes" parent="uint">
 			<value value="0xF653" name="Login_LogOffCharacter" />
