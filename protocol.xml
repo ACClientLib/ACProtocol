@@ -2555,7 +2555,7 @@
 			<value value="0x02" name="UpdateStats" />
 			<value value="0x03" name="UpdateVitals" />
 		</enum>
-		<enum name="ContractStage" parent="uint" text="Stage a contract is in.  Values 4+ appear to provide contract specific update messages">
+		<enum name="ContractStage" parent="uint" text="Stage a contract is in. ContractTracker has a uint instead of this, as 4 or more is 4 + the progress">
 			<value value="0x01" name="New" />
 			<value value="0x02" name="InProgress" />
 			<value value="0x03" name="DoneOrPendingRepeat" text="If this is set, it looks at the time when repeats to show either Done, Available, or # to Repeat" />
@@ -6868,7 +6868,7 @@
 		<type name="ContractTracker" text="Contains information about a contract.">
 			<field type="uint" name="Version" />
 			<field type="ContractId" name="ContractId" />
-			<field type="ContractStage" name="ContractStage" />
+			<field type="uint" name="ContractStage" text="1 to 3 are the values of ContractStage. 4 or more is 4 + the progress that the contract's text shows, such as the number of kills" />
 			<field type="double" name="TimeWhenDone" text="Seconds, 0 if not used" />
 			<field type="double" name="TimeWhenRepeats" text="Seconds from when this is sent until the contract can be done again, 0 if not used" />
 		</type>
