@@ -7117,7 +7117,6 @@
 		</type>
 		<type name="Communication_ChannelBroadcast" queue="Weenie" text="Sends a message to a chat channel" type="0x0147" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="Channel" name="Channel" text="Channel id" />
-			<field type="string" name="SenderName" text="the name of the player sending the message" />
 			<field type="string" name="Message" text="Message being sent" />
 		</type>
 		<type name="Communication_ChannelList" queue="Weenie" type="0x0148" lastUpdater="zegeger" lastUpdate="20170913">
@@ -7538,6 +7537,7 @@
 		</type>
 		<type name="Communication_ChannelBroadcast" queue="UIQueue" text="ChannelBroadcast: Group Chat" type="0x0147" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="Channel" name="Channel" text="Channel id" />
+			<field type="string" name="SenderName" text="the name of the player sending the message" />
 			<field type="string" name="Message" text="Message being sent" />
 		</type>
 		<type name="Communication_ChannelList" queue="UIQueue" text="ChannelList: Provides list of characters listening to a channel, I assume in response to a command" type="0x0148" lastUpdater="zegeger" lastUpdate="20170913">
