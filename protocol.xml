@@ -7406,6 +7406,7 @@
 			<field type="EquipMask" name="Slot" text="the slot(s) the item uses" />
 		</type>
 		<type name="Social_CharacterTitleTable" queue="UIQueue" text="Titles for the current character." type="0x0029" lastUpdater="zegeger" lastUpdate="20170913">
+			<field type="uint" name="Version" text="always 1" />
 			<field type="uint" name="DisplayTitle" text="the title Id of the currently active title" />
 			<field type="PackableList" genericType="uint" name="Titles" text="Titles character currently has." />
 		</type>
