@@ -5340,7 +5340,8 @@
 		<type name="float" primitive="true" size="4" />
 		<type name="double" primitive="true" size="8" />
 		<type name="string" primitive="true" />
-		<type name="WString" parent="string" />
+		<type name="String32L" parent="string" text="A uint length of the data that follows, then the string length packed into 1 byte, or 2 if it is 128 or more, then 1 byte per character" />
+		<type name="WString" parent="string" text="The number of characters packed into 1 byte, or 2 if it is 128 or more, then 2 bytes (UTF-16) per character. Not padded" />
 		<type name="WORD" parent="ushort" />
 		<type name="DWORD" parent="uint" />
 		<type name="PackedWORD" primitive="ushort" param="didFirstId" />
@@ -5420,10 +5421,10 @@
 			<field name="AccountToLoginAs" type="string" text="The name of the account to login as (admin only)." />
 			<switch name="AuthType">
 				<case value="0x00000002">
-					<field type="WString" name="Password" text="The password for this account, when using NetaAuthType.AccountPassword" />
+					<field type="String32L" name="Password" text="The password for this account, when using NetaAuthType.AccountPassword" />
 				</case>
 				<case value="0x40000002">
-					<field type="string" name="GlsTicket" text="The GlsTicket for this account, when using NetaAuthType.GlsTicket" />
+					<field type="String32L" name="GlsTicket" text="The GlsTicket for this account, when using NetaAuthType.GlsTicket" />
 				</case>
 			</switch>
 		</type>
