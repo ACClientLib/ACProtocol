@@ -5128,6 +5128,10 @@
 			<value name="SummoningLowering" value="697" />
 			<value name="ExtraSummoningSkillRaising" value="698" />
 			<value name="SetSummoningRaising" value="699" />
+			<value name="HoneyedLifeMead" value="700" text="Name made up: it's the name of the only spell in this category" />
+			<value name="HoneyedManaMead" value="701" text="Name made up: it's the name of the only spell in this category" />
+			<value name="HoneyedVigorMead" value="702" text="Name made up: it's the name of the only spell in this category" />
+			<value name="TwistingWounds" value="703" text="Name made up: it's the name of the only spell in this category" />
 			<value name="ParagonEnduranceRaising" value="704" />
 			<value name="ParagonManaRaising" value="705" />
 			<value name="ParagonStaminaRaising" value="706" />
