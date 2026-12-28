@@ -5163,6 +5163,7 @@
 			<value name="GauntletVitalityRaising" value="731" />
 			<value name="GauntletCriticalDamageRatingRaising" value="732" />
 			<value name="GauntletCriticalDamageReductionRatingRaising" value="733" />
+			<value name="Cooldown" value="0x8000" text="Used for the time before an item can be used again, not for a spell" />
 		</enum>
 		<enum name="HeritageGroup" parent="byte" text="Heritage of a player">
 			<value value="0x00" name="Invalid" />
