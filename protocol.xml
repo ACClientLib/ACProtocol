@@ -7454,7 +7454,7 @@
 			<field type="ObjectId" name="ScribeId" text="The author of the inscription (and not coincidentally, the book title)." />
 			<field type="string" name="ScribeName" text="The name of the inscription author." />
 		</type>
-		<type name="Writing_BookModifyPageResponse" queue="UIQueue" text="Response to an attempt to change a page in a book." type="0x00B5">
+		<type name="Writing_BookModifyPageResponse" queue="UIQueue" text="Response to an attempt to change a page in a book. The client ignores this." type="0x00B5">
 			<field type="ObjectId" name="BookId" text="The readable object being changed." />
 			<field type="uint" name="PageNumber" text="The 0-based index of the page being changed in the book." />
 			<field type="bool" name="Success" text="Whether the request was successful" />
