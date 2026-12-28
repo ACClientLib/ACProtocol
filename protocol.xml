@@ -92,6 +92,7 @@
 			<value value="0x01DE" name="Qualities_RemovePositionEvent" />
 			<value value="0x01E0" name="Communication_HearEmote" />
 			<value value="0x01E2" name="Communication_HearSoulEmote" />
+			<value value="0x0248" name="House_UpdateRestrictions" />
 			<value value="0x02B8" name="Qualities_PrivateRemoveInt64Event" />
 			<value value="0x02B9" name="Qualities_RemoveInt64Event" />
 			<value value="0x02BB" name="Communication_HearSpeech" />
@@ -226,7 +227,6 @@
 			<value value="0x0226" name="House_HouseStatus" />
 			<value value="0x0227" name="House_UpdateRentTime" />
 			<value value="0x0228" name="House_UpdateRentPayment" />
-			<value value="0x0248" name="House_UpdateRestrictions" />
 			<value value="0x0257" name="House_UpdateHAR" />
 			<value value="0x0259" name="House_HouseTransaction" />
 			<value value="0x0264" name="Item_QueryItemManaResponse" />
@@ -7664,11 +7664,6 @@
 		<type name="House_UpdateRentPayment" queue="UIQueue" text="Update Rent Payment" type="0x0228" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="PackableList" genericType="HousePayment" name="Rent" />
 		</type>
-		<type name="House_UpdateRestrictions" queue="UIQueue" text="Update Restrictions" type="0x0248" lastUpdater="zegeger" lastUpdate="20170913">
-			<field type="byte" name="Sequence" text="Sequence value for restrictions list for this house" />
-			<field type="ObjectId" name="SenderId" text="Object having restrictions updated" />
-			<field type="RestrictionDB" name="Restrictions" text="Restrictions database" />
-		</type>
 		<type name="House_UpdateHAR" queue="UIQueue" text="House Guest List" type="0x0257" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="HAR" name="GuestList" text="Set of house access records" />
 		</type>
@@ -7986,6 +7981,11 @@
 				<field type="byte" name="Sequence" />
 				<field type="ObjectId" name="ObjectId" text="Id of object being updated" />
 				<field type="PropertyPosition" name="Type" />
+			</type>
+			<type name="House_UpdateRestrictions" queue="UIQueue" text="Update Restrictions. Retail servers sent this as a message of its own, but ACE sends it as an event" type="0x0248" lastUpdater="zegeger" lastUpdate="20170913">
+				<field type="byte" name="Sequence" text="Sequence value for restrictions list for this house" />
+				<field type="ObjectId" name="SenderId" text="Object having restrictions updated" />
+				<field type="RestrictionDB" name="Restrictions" text="Restrictions database" />
 			</type>
 			<type name="Qualities_PrivateRemoveInt64Event" queue="UIQueue" text="Remove an int64 property from the character" type="0x02B8" lastUpdater="zegeger" lastUpdate="20170913">
 				<field type="byte" name="Sequence" />
