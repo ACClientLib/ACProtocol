@@ -7640,9 +7640,10 @@
 		<type name="Trade_CloseTrade" queue="UIQueue" text="CloseTrade: End trading" type="0x01FF" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="EndTradeReason" name="Reason" text="Reason trade was cancelled" />
 		</type>
-		<type name="Trade_AddToTrade" queue="UIQueue" text="RemoveFromTrade: Item was removed from trade window" type="0x0200" lastUpdater="zegeger" lastUpdate="20170913">
-			<field type="ObjectId" name="ObjectId" text="The item being removed from trade window" />
-			<field type="TradeSide" name="Side" text="Side of the trade window object was removed" />
+		<type name="Trade_AddToTrade" queue="UIQueue" text="AddToTrade: Item was added to trade window" type="0x0200" lastUpdater="zegeger" lastUpdate="20170913">
+			<field type="ObjectId" name="ObjectId" text="The item being added to the trade window" />
+			<field type="TradeSide" name="Side" text="Side of the trade window the object was added to" />
+			<field type="uint" name="Slot" text="Slot in the trade window that the object goes in. Always 0 in captures" />
 		</type>
 		<type name="Trade_RemoveFromTrade" queue="UIQueue" text="Removes an item from the trade window, not sure if this is used still?" type="0x0201" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="ObjectId" name="ObjectId" text="The item being removed from the trade window" />
