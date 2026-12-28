@@ -6352,6 +6352,8 @@
 			<field type="ObjectId" name="InitiatorId" text="Id of person who initiated the trade" />
 			<field type="bool" name="Accepted" text="Whether you accepted this trade" />
 			<field type="bool" name="PartnerAccepted" text="Whether the partner accepted this trade" />
+			<field type="PackableList" genericType="ContentProfile" name="Items" text="What you offer" />
+			<field type="PackableList" genericType="ContentProfile" name="PartnerItems" text="What the partner offers" />
 		</type>
 		<type name="JumpPack" text="A jump with sequences">
 			<field type="float" name="Extent" text="Power of jump?" />
