@@ -2327,8 +2327,8 @@
 			<value value="0x47" name="ThrownWeaponCombat" />
 			<value value="0xE8" name="BowNoAmmo" />
 			<value value="0xE9" name="CrossBowNoAmmo" />
-			<value value="0x138" name="AtlatlCombat" />
-			<value value="0x139" name="ThrownShieldCombat" />
+			<value value="0x13B" name="AtlatlCombat" />
+			<value value="0x13C" name="ThrownShieldCombat" />
 		</enum>
 		<enum name="MovementCommand" parent="ushort" text="The movement (forward, side, turn) for a character or monster.">
 			<value value="0x01" name="HoldRun" />
