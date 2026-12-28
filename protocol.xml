@@ -8033,13 +8033,13 @@
 			<type name="Qualities_PrivateUpdateFloat" queue="UIQueue" text="Set or update an Object float property value" type="0x02D3" lastUpdater="zegeger" lastUpdate="20170913">
 				<field type="byte" name="Sequence" text="sequence number" />
 				<field type="PropertyFloat" name="Key" text="Float property Id" />
-				<field type="float" name="Value" text="Float property value" />
+				<field type="double" name="Value" text="Float property value" />
 			</type>
 			<type name="Qualities_UpdateFloat" queue="UIQueue" text="Set or update an Object float property value" type="0x02D4" lastUpdater="zegeger" lastUpdate="20170913">
 				<field type="byte" name="Sequence" text="sequence number" />
 				<field type="ObjectId" name="ObjectId" text="object Id" />
 				<field type="PropertyFloat" name="Key" text="Float property Id" />
-				<field type="float" name="Value" text="Float property value" />
+				<field type="double" name="Value" text="Float property value" />
 			</type>
 			<type name="Qualities_PrivateUpdateString" queue="UIQueue" text="Set or update an Object String property value" type="0x02D5" lastUpdater="zegeger" lastUpdate="20170913">
 				<field type="byte" name="Sequence" text="sequence number" />
