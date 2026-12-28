@@ -26,11 +26,6 @@
 			<value value="0x04000000" name="EchoResponse" />
 			<value value="0x08000000" name="Flow" />
 		</enum>
-		<enum name="FragmentGroup" parent="ushort" proto="true">
-			<value value="5" name="Event" />
-			<value value="9" name="Private" />
-			<value value="10" name="Object" />
-		</enum>
 		<enum name="ServerSwitchType" parent="uint" proto="true" text="The type of server to switch">
 			<value value="0" name="World" />
 			<value value="1" name="Logon" />
@@ -47,7 +42,7 @@
 			<value value="0x00000002" name="AccountPassword" />
 			<value value="0x40000002" name="GlsTicket" />
 		</enum>
-		<enum name="GameMessageGroup" parent="uint">
+		<enum name="GameMessageGroup" parent="ushort" proto="true" text="Queue that handles a message, sent in each fragment header">
 			<value value="0x0001" name="Event" />
 			<value value="0x0002" name="Control" text="C2S, small number of admin messages and a few others" />
 			<value value="0x0003" name="Weenie" text="C2S, most all game actions, all ordered" />
@@ -5840,7 +5835,7 @@
 				<subfield type="ushort" name="BodySize" value="Size - 16" text="The size of just the body following this header data" />
 			</field>
 			<field type="ushort" name="Index" text="The zero-based index of Count total fragment bodies that will be used to contruct the message data" />
-			<field type="FragmentGroup" name="Group" />
+			<field type="GameMessageGroup" name="Group" />
 			<vector name="Data" length="BodySize" type="byte" text="The fragment body data" />
 		</type>
 		<type name="GeneratorTable">
