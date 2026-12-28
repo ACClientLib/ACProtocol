@@ -325,9 +325,9 @@
 			<value value="0x00A4" name="Fellowship_Dismiss" />
 			<value value="0x00A5" name="Fellowship_Recruit" />
 			<value value="0x00A6" name="Fellowship_UpdateRequest" />
-			<value value="0x00AA" name="Writing_BookAddPage" />
+			<value value="0x00AA" name="Writing_BookData" />
 			<value value="0x00AB" name="Writing_BookModifyPage" />
-			<value value="0x00AC" name="Writing_BookData" />
+			<value value="0x00AC" name="Writing_BookAddPage" />
 			<value value="0x00AD" name="Writing_BookDeletePage" />
 			<value value="0x00AE" name="Writing_BookPageData" />
 			<value value="0x00BF" name="Writing_SetInscription" />
@@ -7069,7 +7069,7 @@
 		<type name="Fellowship_UpdateRequest" queue="Weenie" text="Update request" type="0x00A6" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="bool" name="On" text="Whether the fellowship UI is visible" />
 		</type>
-		<type name="Writing_BookAddPage" queue="Weenie" text="Request update to book data (seems to be sent after failed add page)" type="0x00AA" lastUpdater="zegeger" lastUpdate="20170913">
+		<type name="Writing_BookData" queue="Weenie" text="Request update to book data (seems to be sent after failed add page)" type="0x00AA" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="ObjectId" name="ObjectId" text="Object id of book" />
 		</type>
 		<type name="Writing_BookModifyPage" queue="Weenie" text="Updates a page in a book" type="0x00AB" lastUpdater="zegeger" lastUpdate="20170913">
@@ -7077,7 +7077,7 @@
 			<field type="int" name="PageNum" text="Number of page being updated" />
 			<field type="string" name="PageText" text="New text for the page" />
 		</type>
-		<type name="Writing_BookData" queue="Weenie" text="Add a page to a book" type="0x00AC" lastUpdater="zegeger" lastUpdate="20170913">
+		<type name="Writing_BookAddPage" queue="Weenie" text="Add a page to a book" type="0x00AC" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="ObjectId" name="ObjectId" text="Id of book to add a page to" />
 		</type>
 		<type name="Writing_BookDeletePage" queue="Weenie" text="Removes a page from a book" type="0x00AD" lastUpdater="zegeger" lastUpdate="20170913">
