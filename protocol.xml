@@ -44,7 +44,7 @@
 		</enum>
 		<enum name="GameMessageGroup" parent="ushort" proto="true" text="Queue that handles a message, sent in each fragment header">
 			<value value="0x0001" name="Event" />
-			<value value="0x0002" name="Control" text="C2S, small number of admin messages and a few others" />
+			<value value="0x0002" name="Control" text="Bidirectional, small number of admin messages and a few others" />
 			<value value="0x0003" name="Weenie" text="C2S, most all game actions, all ordered" />
 			<value value="0x0004" name="Logon" text="Bidirectional, login messages, turbine chat" />
 			<value value="0x0005" name="Database" text="Bidirectional, DAT patching" />
@@ -151,6 +151,7 @@
 			<value value="0xF754" name="Effects_PlayScriptId" />
 			<value value="0xF755" name="Effects_PlayScriptType" />
 			<value value="0xF7C1" name="Login_AccountBanned" />
+			<value value="0xF7C2" name="Admin_UnknownF7C2" />
 			<value value="0xF7CA" name="Admin_ReceiveAccountData" />
 			<value value="0xF7CB" name="Admin_ReceivePlayerData" />
 			<value value="0xF7DB" name="Item_UpdateObject" />
@@ -8290,6 +8291,9 @@
 			<type name="Login_AccountBanned" queue="UIQueue" text="Account has been banned" type="0xF7C1" lastUpdater="zegeger" lastUpdate="20170913">
 				<field type="uint" name="BannedUntil" text="Timestamp when ban expires, or 0 for permaban" />
 				<field type="string" name="Text" text="I believe this will be empty (len=1) in current version" />
+			</type>
+			<type name="Admin_UnknownF7C2" queue="Control" text="Purpose unknown, so the name is made up. In captures, always the first message from a new server, and only around weekly maintenance" type="0xF7C2" lastUpdater="amoeba" lastUpdate="20261222">
+				<field type="uint" name="Unknown" text="Always 1 in captures" />
 			</type>
 			<type name="Admin_ReceiveAccountData" queue="UIQueue" text="Admin Receive Account Data" type="0xF7CA" lastUpdater="zegeger" lastUpdate="20170913">
 				<field type="uint" name="Unknown" />
