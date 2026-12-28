@@ -8050,7 +8050,7 @@
 			<type name="Qualities_UpdateString" queue="UIQueue" text="Set or update an Object String property value" type="0x02D6" lastUpdater="zegeger" lastUpdate="20170913">
 				<field type="byte" name="Sequence" text="sequence number" />
 				<field type="PropertyString" name="Key" text="String property Id" />
-				<field type="ObjectId" name="ObjectId" text="object Id. It comes after the property here, unlike in the other updates of objects" />
+				<field type="ObjectId" name="ObjectId" text="object Id. Retail servers sent it after the property, but the client reads it first, so it ignores this message" />
 				<align type="DWORD" />
 				<field type="string" name="Value" text="String property value" />
 			</type>
