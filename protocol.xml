@@ -2481,6 +2481,7 @@
 			<value value="0x01" name="CriticalProtectionAugmentation" />
 			<value value="0x02" name="Recklessness" />
 			<value value="0x04" name="SneakAttack" />
+			<value value="0x08" name="Overpower" />
 		</enum>
 		<enum name="DamageLocation" parent="uint" text="The DamageLocation indicates where damage was done.">
 			<value value="0x00" name="Head" />
