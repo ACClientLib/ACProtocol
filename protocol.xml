@@ -6869,8 +6869,8 @@
 			<field type="uint" name="Version" />
 			<field type="ContractId" name="ContractId" />
 			<field type="ContractStage" name="ContractStage" />
-			<field type="long" name="TimeWhenDone" />
-			<field type="long" name="TimeWhenRepeats" />
+			<field type="double" name="TimeWhenDone" text="Seconds, 0 if not used" />
+			<field type="double" name="TimeWhenRepeats" text="Seconds from when this is sent until the contract can be done again, 0 if not used" />
 		</type>
 		<type name="ContractTrackerTable" text="Contains table of ContractTrackers">
 			<field type="PackableHashTable" genericKey="uint" genericValue="ContractTracker" name="ContactTrackers" text="Set of contract trackers  with the contractId as the key and some additional info for them" />
