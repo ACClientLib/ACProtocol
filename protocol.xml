@@ -365,10 +365,10 @@
 			<value value="0x0217" name="Character_DisplayPlayerConsentList" />
 			<value value="0x0218" name="Character_RemoveFromPlayerConsentList" />
 			<value value="0x0219" name="Character_AddPlayerPermission" />
+			<value value="0x021A" name="Character_RemovePlayerPermission" />
 			<value value="0x021C" name="House_BuyHouse" />
 			<value value="0x021E" name="House_QueryHouse" />
 			<value value="0x021F" name="House_AbandonHouse" />
-			<value value="0x0220" name="Character_RemovePlayerPermission" />
 			<value value="0x0221" name="House_RentHouse" />
 			<value value="0x0224" name="Character_SetDesiredComponentLevel" />
 			<value value="0x0245" name="House_AddPermanentGuest" />
@@ -7189,15 +7189,15 @@
 		<type name="Character_AddPlayerPermission" queue="Weenie" text="Grants a player corpse looting permission, /permit add" type="0x0219" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="string" name="TargetName" text="Name of player to grant permission to loot the playes corpses" />
 		</type>
+		<type name="Character_RemovePlayerPermission" queue="Weenie" text="Revokes a player's corpse looting permission, /permit remove" type="0x021A" lastUpdater="zegeger" lastUpdate="20170913">
+			<field type="string" name="TargetName" text="Name of player to remove permission to loot the playes corpses" />
+		</type>
 		<type name="House_BuyHouse" queue="Weenie" text="Buy a house" type="0x021C" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="ObjectId" name="ObjectId" />
 			<field type="PackableList" genericType="ObjectId" name="Items" text="items being used to buy the house" />
 		</type>
 		<type name="House_QueryHouse" queue="Weenie" text="Query your house info, during signin" type="0x021E" lastUpdater="zegeger" lastUpdate="20170913" />
 		<type name="House_AbandonHouse" queue="Weenie" text="Abandons your house" type="0x021F" lastUpdater="zegeger" lastUpdate="20170913" />
-		<type name="Character_RemovePlayerPermission" queue="Weenie" text="Revokes a player's corpse looting permission, /permit remove" type="0x0220" lastUpdater="zegeger" lastUpdate="20170913">
-			<field type="string" name="TargetName" text="Name of player to remove permission to loot the playes corpses" />
-		</type>
 		<type name="House_RentHouse" queue="Weenie" text="Pay rent for a house" type="0x0221" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="ObjectId" name="ObjectId" />
 			<field type="PackableList" genericType="ObjectId" name="Items" text="items being used to pay the house rent" />
