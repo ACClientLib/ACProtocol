@@ -74,7 +74,6 @@
 		</enum>
 		<enum name="S2CMessage" text="Server to Client message opcodes" parent="uint">
 			<value value="0x0024" name="Item_ServerSaysRemove" />
-			<value value="0x00A0" name="Character_ServerSaysAttemptFailed" />
 			<value value="0x0197" name="Item_UpdateStackSize" />
 			<value value="0x019E" name="Combat_HandlePlayerDeathEvent" />
 			<value value="0x01D1" name="Qualities_PrivateRemoveIntEvent" />
@@ -180,6 +179,7 @@
 			<value value="0x0052" name="Item_StopViewingObjectContents" />
 			<value value="0x0062" name="Vendor_VendorInfo" />
 			<value value="0x0075" name="Character_StartBarber" />
+			<value value="0x00A0" name="Character_ServerSaysAttemptFailed" />
 			<value value="0x00A3" name="Fellowship_Quit" />
 			<value value="0x00A4" name="Fellowship_Dismiss" />
 			<value value="0x00B4" name="Writing_BookOpen" />
@@ -7438,6 +7438,10 @@
 			<field type="int" name="Option1" text="Specifies the toggle option for some races, such as floating empyrean or flaming head on undead" />
 			<field type="int" name="Option2" text="Seems to be unused" />
 		</type>
+		<type name="Character_ServerSaysAttemptFailed" queue="UIQueue" text="Something that the player tried to do with an item failed, such as moving, wielding or giving it" type="0x00A0">
+			<field type="ObjectId" name="ObjectId" text="The item" />
+			<field type="WeenieError" name="Reason" text="Why it failed" />
+		</type>
 		<type name="Fellowship_Quit" queue="UIQueue" text="Member left fellowship" type="0x00A3" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="bool" name="Disband" text="Whether to disband the fellowship while quiting" />
 		</type>
@@ -7908,10 +7912,6 @@
 		<s2c>
 			<type name="Item_ServerSaysRemove" queue="UIQueue" text="Sent every time an object you are aware of ceases to exist. Merely running out of range does not generate this message - in that case, the client just automatically stops tracking it after receiving no updates for a while (which I presume is a very short while)." type="0x0024" lastUpdater="zegeger" lastUpdate="20170913">
 				<field type="ObjectId" name="ObjectId" text="The object that ceases to exist." />
-			</type>
-			<type name="Character_ServerSaysAttemptFailed" queue="UIQueue" text="Failure to give an item" type="0x00A0" lastUpdater="zegeger" lastUpdate="20170913">
-				<field type="ObjectId" name="ObjectId" text="Item that could not be given" />
-				<field type="WeenieError" name="Reason" text="Failure reason code" />
 			</type>
 			<type name="Item_UpdateStackSize" queue="UIQueue" text="For stackable items, this changes the number of items in the stack." type="0x0197" lastUpdater="zegeger" lastUpdate="20170913">
 				<field type="byte" name="Sequence" text="Sequence number for this message" />
