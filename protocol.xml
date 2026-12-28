@@ -5236,12 +5236,6 @@
 			<value value="0x20000000" name="LFGChannel" />
 			<value value="0x40000000" name="RoleplayChannel" />
 		</enum>
-		<enum name="EnchantmentMask" parent="uint">
-			<value value="0x03912021" name="Multiplicative" />
-			<value value="0x03912021" name="Additive" />
-			<value value="0x03912021" name="Vitae" />
-			<value value="0x03912021" name="Cooldown" />
-		</enum>
 		<enum name="EnchantmentTypeFlags" parent="uint" mask="true">
 			<value value="0x0000000" name="Undef" />
 			<value value="0x0000001" name="Attribute" />
