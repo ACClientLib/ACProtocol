@@ -2330,6 +2330,8 @@
 			<value value="0x45" name="TwoHandedStaffCombat" />
 			<value value="0x46" name="DualWieldCombat" />
 			<value value="0x47" name="ThrownWeaponCombat" />
+			<value value="0x48" name="Graze" />
+			<value value="0x49" name="Magic" />
 			<value value="0xE8" name="BowNoAmmo" />
 			<value value="0xE9" name="CrossBowNoAmmo" />
 			<value value="0x138" name="AtlatlCombat" />
