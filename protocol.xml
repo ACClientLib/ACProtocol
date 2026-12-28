@@ -187,6 +187,7 @@
 			<value value="0x00A3" name="Fellowship_Quit" />
 			<value value="0x00A4" name="Fellowship_Dismiss" />
 			<value value="0x00B4" name="Writing_BookOpen" />
+			<value value="0x00B5" name="Writing_BookModifyPageResponse" />
 			<value value="0x00B6" name="Writing_BookAddPageResponse" />
 			<value value="0x00B7" name="Writing_BookDeletePageResponse" />
 			<value value="0x00B8" name="Writing_BookPageDataResponse" />
@@ -7452,6 +7453,11 @@
 			<field type="string" name="Inscription" text="The inscription comment and the book title." />
 			<field type="ObjectId" name="ScribeId" text="The author of the inscription (and not coincidentally, the book title)." />
 			<field type="string" name="ScribeName" text="The name of the inscription author." />
+		</type>
+		<type name="Writing_BookModifyPageResponse" queue="UIQueue" text="Response to an attempt to change a page in a book." type="0x00B5">
+			<field type="ObjectId" name="BookId" text="The readable object being changed." />
+			<field type="uint" name="PageNumber" text="The 0-based index of the page being changed in the book." />
+			<field type="bool" name="Success" text="Whether the request was successful" />
 		</type>
 		<type name="Writing_BookAddPageResponse" queue="UIQueue" text="Response to an attempt to add a page to a book." type="0x00B6" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="ObjectId" name="BookId" text="The readable object being changed." />
