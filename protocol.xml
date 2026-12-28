@@ -7445,7 +7445,7 @@
 			<field type="WeenieError" name="Reason" text="Why it failed" />
 		</type>
 		<type name="Fellowship_Quit" queue="UIQueue" text="Member left fellowship" type="0x00A3" lastUpdater="zegeger" lastUpdate="20170913">
-			<field type="bool" name="Disband" text="Whether to disband the fellowship while quiting" />
+			<field type="ObjectId" name="ObjectId" text="Id of player who left the fellowship" />
 		</type>
 		<type name="Fellowship_Dismiss" queue="UIQueue" text="Member dismissed from fellowship" type="0x00A4" lastUpdater="zegeger" lastUpdate="20170913">
 			<field type="ObjectId" name="ObjectId" text="Id of player being dismissed from the fellowship" />
