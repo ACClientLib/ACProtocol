@@ -6142,7 +6142,7 @@
 					<field type="IconHighlight" name="Effects" text="the type of highlight (outline) applied to the object's icon" />
 				</mask>
 				<mask value="0x00000200">
-					<field type="WieldType" name="CombatUse" text="the type of wieldable item this is" />
+					<field type="CombatUse" name="CombatUse" text="how this item is used in combat, if it is" />
 				</mask>
 				<mask value="0x00000400">
 					<field type="ushort" name="Structure" text="the number of uses remaining for this item (also salvage quantity)" />
@@ -6273,7 +6273,7 @@
 					<field type="AmmoType" name="AmmunitionType" text="missile ammunition type" />
 				</mask>
 				<mask value="0x00000200">
-					<field type="WieldType" name="CombatUse" text="the type of wieldable item this is" />
+					<field type="CombatUse" name="CombatUse" text="how this item is used in combat, if it is" />
 				</mask>
 				<mask value="0x00000400">
 					<field type="ushort" name="Structure" text="the number of uses remaining for this item (also salvage quantity)" />
