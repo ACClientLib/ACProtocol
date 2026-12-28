@@ -6080,8 +6080,8 @@
 			<field name="InFriends" type="PackableList" genericType="ObjectId" />
 		</type>
 		<type name="ItemProfile" text="Data related to an item, namely the amount and description">
-			<field type="uint" name="PackedAmount">
-				<subfield type="int" name="Amount" value="PackedAmount &amp; 0xFFFFFF" text="the number of items for sale (-1 for an unlimited supply)" />
+			<field type="int" name="PackedAmount">
+				<subfield type="int" name="Amount" value="(PackedAmount &lt;&lt; 8) &gt;&gt; 8" text="the number of items for sale (-1 for an unlimited supply)" />
 				<subfield type="int" name="PwdType" value="PackedAmount &gt;&gt; 24" text="flag indicating whether the new or old PublicWeenieDesc is used" />
 			</field>
 			<field type="ObjectId" name="ObjectId" text="the object Id of the item" />
