@@ -5356,7 +5356,7 @@
 		</type>
 		<type name="PHashTable" parent="Dictionary" templated="T,U" text="HashTable which is packable for network">
 			<field type="uint" name="PackedSize">
-				<subfield type="uint" name="Buckets" value="(uint)1 &lt;&lt; ((int)PackedSize &gt;&gt; 24)" />
+				<subfield type="uint" name="BucketSizeIndex" value="PackedSize &gt;&gt; 24" text="Index into the client's list of bucket counts: 11, 23, 47, 89, 191, 383, 761, 1531, 3067, 6143, 12281, 24571, 49139, 98299, 196597, 393209, 786431, 1572853, 3145721, 6291449, 12582893, 25165813, 50331599. So 3 is 89 buckets. The entries must be in order of their bucket, which is the key modulo the number of buckets for number keys. The client drops an entry whose bucket is lower than that of the entry before" />
 				<subfield type="uint" name="Count" value="PackedSize &amp; 0xFFFFFF" />
 			</field>
 			<table name="Table" length="Count" key="T" value="U" />
