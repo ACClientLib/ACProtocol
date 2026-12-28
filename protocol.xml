@@ -2525,7 +2525,7 @@
 			<value value="0x00" name="Normal" />
 			<value value="0x02" name="EnteredCombat" />
 			<value value="0x51" name="Cancelled" />
-			<value value="0x451" name="TradeClosed" text="Has the same number as TradeClosed in WeenieError" />
+			<value value="0x451" name="TradeClosed" text="Retail servers sent this for most closed trades. The name is from WeenieError, which has the same number" />
 		</enum>
 		<enum name="TradeSide" parent="uint" text="The TradeSide identifies the side of the trade window.">
 			<value value="0x01" name="Self" />
