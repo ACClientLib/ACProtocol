@@ -657,6 +657,7 @@
 			<value name="PhysicsCantTransition" value="0x001B" />
 			<value name="PhysicsMaxDistanceExceeded" value="0x001C" />
 			<value name="YoureTooBusy" value="0x001D" />
+			<value name="IsTooBusyToAcceptGifts" value="0x001E" />
 			<value name="CannotSendMessage" value="0x001F" />
 			<value name="IllegalInventoryTransaction" value="0x0020" />
 			<value name="ExternalWeenieObject" value="0x0021" />
@@ -669,6 +670,7 @@
 			<value name="Frozen" value="0x0028" />
 			<value name="Stuck" value="0x0029" />
 			<value name="YouAreTooEncumbered" value="0x002A" />
+			<value name="CannotCarryAnymore" value="0x002B" />
 			<value name="BadContain" value="0x002C" />
 			<value name="BadParent" value="0x002D" />
 			<value name="BadDrop" value="0x002E" />
@@ -709,6 +711,7 @@
 			<value name="UnhandledStatAnswer" value="0x03EC" />
 			<value name="HeartAttack" value="0x03ED" />
 			<value name="TheContainerIsClosed" value="0x03EE" />
+			<value name="IsNotAcceptingGiftsRightNow" value="0x03EF" />
 			<value name="InvalidInventoryLocation" value="0x03F0" />
 			<value name="ChangeCombatModeFailure" value="0x03F1" />
 			<value name="FullInventoryLocation" value="0x03F2" />
@@ -889,6 +892,7 @@
 			<value name="ItemDoesntHaveEnoughMana" value="0x04C8" />
 			<value name="YouHaveBeenInPKBattleTooRecently" value="0x04CC" />
 			<value name="TradeAiRefuseEmote" value="0x04CD" />
+			<value name="AiRefuseItemDuringEmote" value="0x04CE" />
 			<value name="YouFailToAlterSkill" value="0x04D0" />
 			<value name="FellowshipDeclined" value="0x04DB" />
 			<value name="FellowshipTimeout" value="0x04DC" />
