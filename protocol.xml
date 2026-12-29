@@ -8483,7 +8483,7 @@
 					<field type="CICMDCommandHeader" name="CICMDCommand" text="Only valid if packet header has CICMDCommand flag" />
 				</mask>
 				<mask value="PacketHeaderFlags.TimeSync">
-					<field type="ulong" name="Time" text="Only valid if packet header has TimeSync flag" />
+					<field type="double" name="Time" text="Time on the client, in seconds. Only valid if packet header has TimeSync flag" />
 				</mask>
 				<mask value="PacketHeaderFlags.EchoRequest">
 					<field type="float" name="EchoTime" text="Only valid if packet header has EchoRequest flag" />
